@@ -1,0 +1,58 @@
+[
+  {
+    "n": 64,
+    "w": 8,
+    "skip": 2,
+    "edges_full": 4032,
+    "edges_window": 960,
+    "edges_knitted": 1984,
+    "density_knitted": 0.4844,
+    "compression": 2.0,
+    "hops_window": 4,
+    "hops_knitted": 2,
+    "chordal": true,
+    "connected": true
+  },
+  {
+    "n": 128,
+    "w": 11,
+    "skip": 4,
+    "edges_full": 16256,
+    "edges_window": 2695,
+    "edges_knitted": 3719,
+    "density_knitted": 0.227,
+    "compression": 4.4,
+    "hops_window": 6,
+    "hops_knitted": 2,
+    "chordal": true,
+    "connected": true
+  },
+  {
+    "n": 256,
+    "w": 16,
+    "skip": 8,
+    "edges_full": 65280,
+    "edges_window": 7936,
+    "edges_knitted": 8960,
+    "density_knitted": 0.1367,
+    "compression": 7.3,
+    "hops_window": 8,
+    "hops_knitted": 2,
+    "chordal": true,
+    "connected": true
+  },
+  {
+    "n": 512,
+    "w": 22,
+    "skip": 14,
+    "edges_full": 261632,
+    "edges_window": 22044,
+    "edges_knitted": 23340,
+    "density_knitted": 0.089,
+    "compression": 11.2,
+    "hops_window": 12,
+    "hops_knitted": 2,
+    "chordal": true,
+    "connected": true
+  }
+]
